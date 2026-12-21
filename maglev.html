@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>磁気浮上式鉄道｜鉄道車両の種類について</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header>
@@ -13,12 +14,24 @@
       <p>鉄道車両の種類について</p>
     </header>
     <main>
-      <div class="image">
-        <!-- 画像URLをimg srcに設定してください -->
-        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Series_L0.JPG" alt="磁気浮上式鉄道の写真（画像URLを設定）">
-        <p>画像を掲載する際は、適切な利用条件を確認してください。</p>
-      </div>
-      <p class="credit">画像著作者：Saruno Hirobano(<a href="https://commons.wikimedia.org/wiki/File:Series_L0.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>)　／　画像出典・利用条件： CC-BY-SA-3.0</p>
+      <section id="carousel">
+        <div id="track">
+          <a class="banner" href="https://commons.wikimedia.org/wiki/File:Series_L0.JPG" target="_blank" rel="noopener">
+            <img class="image" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Series_L0.JPG" alt="磁気浮上式鉄道の写真">
+            <span class="label">リニア中央新幹線　L0系</span>
+          </a>
+          <a class="banner" href="" target="_blank" rel="noopener">
+            <img class="image" src="" alt="磁気浮上式鉄道の写真">
+            <span class="label"></span>
+          </a>
+          <a class="banner" href="" target="_blank" rel="noopener">
+            <img class="image" src="" alt="磁気浮上式鉄道の写真">
+            <span class="label"></span>
+          </a>
+        </div>
+      </section>
+      <p id="status" aria-live="polite">1 / 3：リニア中央新幹線　L0系</p>
+      <p class="credit">画像のソース元について確認するためには、画像をクリックしてください。</p>
       <article>
         <h2>磁気浮上式鉄道とは</h2>
         <p>磁気浮上式鉄道は、磁力を利用して車両を浮上させたり、案内したり、推進したりする鉄道方式です。車輪とレールの接触に頼らず、磁力によって車両と走行路の間に非接触の状態を作る方式があります。</p>
