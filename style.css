@@ -179,6 +179,10 @@ header a:hover {
     text-decoration: underline;
 }
 
+.sitemap {
+    margin-top: 28px;
+}
+
 @media (max-width: 540px) {
     body {
         padding: 25px 0 38px; /* スマホでは横いっぱいに表示して左右のバナーを見やすく */
